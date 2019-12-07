@@ -1,0 +1,4 @@
+# Contributing
+Wanna contribute? Here is some info you should know:
+* **Use doublequotes.** They’re better, look nicer, and ESLint/DeepScan/myself will ask you to fix if you don’t.
+* **Try your best to style commit names like “<type (eg feat, fix)>: <file name (if the commit is about a specific file)>: <what you did>”.** This makes it easy from a quick glance to see what you did. If you’re in a hurry, forget to type it out or if it’s a minor commit, anything is fine as long as it makes sense.
